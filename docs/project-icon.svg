@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-labelledby="title">
+  <title id="title">How Long Is Long-Term Connectedness?</title>
+  <rect width="128" height="128" rx="28" fill="#005978"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="64" cy="64" r="40" stroke="white" stroke-width="7"/>
+    <path d="M64 40v24l20 10" stroke="#92F1CC" stroke-width="8" />
+    <circle cx="64" cy="64" r="6" fill="#92F1CC"/>
+  </g>
+</svg>
